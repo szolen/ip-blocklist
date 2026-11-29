@@ -7,22 +7,22 @@
         "tor_exit/tor_exit.txt"
       ],
       "feed_id": "tor_exit",
-      "generated_at": "2026-11-29T08:34:40+00:00",
+      "generated_at": "2026-11-29T17:38:20+00:00",
       "metadata": {
         "parser": "tor_exit"
       },
       "output_dir": "tor_exit",
       "output_file": "tor_exit.txt",
-      "record_count": 699,
+      "record_count": 697,
       "stats": {
-        "aggregated_entries": 699,
+        "aggregated_entries": 697,
         "aggregation_reduced_by": 564,
-        "candidate_lines": 2835,
-        "duplicate_entries": 1572,
+        "candidate_lines": 2832,
+        "duplicate_entries": 1571,
         "invalid_entries": 0,
-        "normalized_entries": 1263,
-        "total_lines": 11331,
-        "valid_entries": 1263
+        "normalized_entries": 1261,
+        "total_lines": 11319,
+        "valid_entries": 1261
       },
       "status": "success"
     },
@@ -33,7 +33,7 @@
         "spamhaus_drop/spamhaus_drop.txt"
       ],
       "feed_id": "spamhaus_drop",
-      "generated_at": "2026-11-29T08:34:41+00:00",
+      "generated_at": "2026-11-29T17:38:20+00:00",
       "metadata": {
         "parser": "spamhaus_drop"
       },
@@ -56,7 +56,7 @@
       "chunk_count": 0,
       "chunk_files": [],
       "feed_id": "spamhaus_edrop",
-      "generated_at": "2026-11-29T08:34:41+00:00",
+      "generated_at": "2026-11-29T17:38:20+00:00",
       "metadata": {
         "parser": "spamhaus_drop"
       },
@@ -84,22 +84,22 @@
         "firehol_level1/firehol_level1.txt"
       ],
       "feed_id": "firehol_level1",
-      "generated_at": "2026-11-29T08:34:41+00:00",
+      "generated_at": "2026-11-29T17:38:20+00:00",
       "metadata": {
         "parser": "firehol_level1"
       },
       "output_dir": "firehol_level1",
       "output_file": "firehol_level1.txt",
-      "record_count": 4611,
+      "record_count": 4600,
       "stats": {
-        "aggregated_entries": 4611,
+        "aggregated_entries": 4600,
         "aggregation_reduced_by": 0,
-        "candidate_lines": 4611,
+        "candidate_lines": 4600,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 4611,
-        "total_lines": 4644,
-        "valid_entries": 4611
+        "normalized_entries": 4600,
+        "total_lines": 4633,
+        "valid_entries": 4600
       },
       "status": "success"
     },
@@ -110,7 +110,7 @@
         "emerging_compromised/emerging_compromised.txt"
       ],
       "feed_id": "emerging_compromised",
-      "generated_at": "2026-11-29T08:34:41+00:00",
+      "generated_at": "2026-11-29T17:38:20+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -133,7 +133,7 @@
       "chunk_count": 0,
       "chunk_files": [],
       "feed_id": "abuse_sslbl",
-      "generated_at": "2026-11-29T08:34:41+00:00",
+      "generated_at": "2026-11-29T17:38:20+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -159,7 +159,7 @@
         "feodo_tracker/feodo_tracker.txt"
       ],
       "feed_id": "feodo_tracker",
-      "generated_at": "2026-11-29T08:34:42+00:00",
+      "generated_at": "2026-11-29T17:38:20+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -185,7 +185,7 @@
         "feodo_recommended/feodo_recommended.txt"
       ],
       "feed_id": "feodo_recommended",
-      "generated_at": "2026-11-29T08:34:42+00:00",
+      "generated_at": "2026-11-29T17:38:21+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -218,16 +218,16 @@
         "cins_army/cins_army.txt"
       ],
       "feed_id": "cins_army",
-      "generated_at": "2026-11-29T08:34:43+00:00",
+      "generated_at": "2026-11-29T17:38:21+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "cins_army",
       "output_file": "cins_army.txt",
-      "record_count": 13532,
+      "record_count": 13990,
       "stats": {
-        "aggregated_entries": 13532,
-        "aggregation_reduced_by": 1468,
+        "aggregated_entries": 13990,
+        "aggregation_reduced_by": 1010,
         "candidate_lines": 15000,
         "duplicate_entries": 0,
         "invalid_entries": 0,
@@ -244,7 +244,7 @@
         "dshield_top20/dshield_top20.txt"
       ],
       "feed_id": "dshield_top20",
-      "generated_at": "2026-11-29T08:34:43+00:00",
+      "generated_at": "2026-11-29T17:38:21+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -270,7 +270,7 @@
         "dshield_top10/dshield_top10.txt"
       ],
       "feed_id": "dshield_top10",
-      "generated_at": "2026-11-29T08:34:43+00:00",
+      "generated_at": "2026-11-29T17:38:21+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -296,7 +296,7 @@
         "dshield_block/dshield_block.txt"
       ],
       "feed_id": "dshield_block",
-      "generated_at": "2026-11-29T08:34:43+00:00",
+      "generated_at": "2026-11-29T17:38:21+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -322,7 +322,7 @@
         "dshield_topips/dshield_topips.txt"
       ],
       "feed_id": "dshield_topips",
-      "generated_at": "2026-11-29T08:34:43+00:00",
+      "generated_at": "2026-11-29T17:38:22+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -346,7 +346,7 @@
       "chunk_files": [],
       "error": "fetch failed: 410 Client Error: Gone for url: https://urlhaus.abuse.ch/downloads/hostfile/",
       "feed_id": "urlhaus",
-      "generated_at": "2026-11-29T08:34:43+00:00",
+      "generated_at": "2026-11-29T17:38:22+00:00",
       "metadata": {},
       "output_dir": "urlhaus",
       "output_file": "urlhaus.txt",
@@ -368,22 +368,22 @@
         "blocklist_de/blocklist_de.txt"
       ],
       "feed_id": "blocklist_de",
-      "generated_at": "2026-11-29T08:34:44+00:00",
+      "generated_at": "2026-11-29T17:38:22+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "blocklist_de",
       "output_file": "blocklist_de.txt",
-      "record_count": 14444,
+      "record_count": 13772,
       "stats": {
-        "aggregated_entries": 14444,
-        "aggregation_reduced_by": 8485,
-        "candidate_lines": 22929,
+        "aggregated_entries": 13772,
+        "aggregation_reduced_by": 8447,
+        "candidate_lines": 22219,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 22929,
-        "total_lines": 22929,
-        "valid_entries": 22929
+        "normalized_entries": 22219,
+        "total_lines": 22219,
+        "valid_entries": 22219
       },
       "status": "success"
     },
@@ -394,7 +394,7 @@
         "binarydefense/binarydefense.txt"
       ],
       "feed_id": "binarydefense",
-      "generated_at": "2026-11-29T08:34:45+00:00",
+      "generated_at": "2026-11-29T17:38:23+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -421,22 +421,22 @@
         "greensnow/greensnow.txt"
       ],
       "feed_id": "greensnow",
-      "generated_at": "2026-11-29T08:34:46+00:00",
+      "generated_at": "2026-11-29T17:38:24+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "greensnow",
       "output_file": "greensnow.txt",
-      "record_count": 2754,
+      "record_count": 2332,
       "stats": {
-        "aggregated_entries": 2754,
-        "aggregation_reduced_by": 151,
-        "candidate_lines": 2905,
+        "aggregated_entries": 2332,
+        "aggregation_reduced_by": 125,
+        "candidate_lines": 2457,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 2905,
-        "total_lines": 2905,
-        "valid_entries": 2905
+        "normalized_entries": 2457,
+        "total_lines": 2457,
+        "valid_entries": 2457
       },
       "status": "success"
     },
@@ -447,22 +447,22 @@
         "public_doh_ipv4/public_doh_ipv4.txt"
       ],
       "feed_id": "public_doh_ipv4",
-      "generated_at": "2026-11-29T08:34:46+00:00",
+      "generated_at": "2026-11-29T17:38:24+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "public_doh_ipv4",
       "output_file": "public_doh_ipv4.txt",
-      "record_count": 1634,
+      "record_count": 1639,
       "stats": {
-        "aggregated_entries": 1634,
-        "aggregation_reduced_by": 75,
-        "candidate_lines": 1709,
+        "aggregated_entries": 1639,
+        "aggregation_reduced_by": 72,
+        "candidate_lines": 1711,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 1709,
-        "total_lines": 1709,
-        "valid_entries": 1709
+        "normalized_entries": 1711,
+        "total_lines": 1711,
+        "valid_entries": 1711
       },
       "status": "success"
     },
@@ -473,25 +473,25 @@
         "public_doh_ipv6/public_doh_ipv6.txt"
       ],
       "feed_id": "public_doh_ipv6",
-      "generated_at": "2026-11-29T08:34:46+00:00",
+      "generated_at": "2026-11-29T17:38:24+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "public_doh_ipv6",
       "output_file": "public_doh_ipv6.txt",
-      "record_count": 1051,
+      "record_count": 1055,
       "stats": {
-        "aggregated_entries": 1051,
+        "aggregated_entries": 1055,
         "aggregation_reduced_by": 60,
-        "candidate_lines": 1111,
+        "candidate_lines": 1115,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 1111,
-        "total_lines": 1111,
-        "valid_entries": 1111
+        "normalized_entries": 1115,
+        "total_lines": 1115,
+        "valid_entries": 1115
       },
       "status": "success"
     }
   ],
-  "generated_at": "2026-11-29T08:34:46+00:00"
+  "generated_at": "2026-11-29T17:38:24+00:00"
 }
