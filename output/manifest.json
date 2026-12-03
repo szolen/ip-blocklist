@@ -7,22 +7,22 @@
         "tor_exit/tor_exit.txt"
       ],
       "feed_id": "tor_exit",
-      "generated_at": "2026-12-02T08:42:36+00:00",
+      "generated_at": "2026-12-03T11:15:05+00:00",
       "metadata": {
         "parser": "tor_exit"
       },
       "output_dir": "tor_exit",
       "output_file": "tor_exit.txt",
-      "record_count": 711,
+      "record_count": 717,
       "stats": {
-        "aggregated_entries": 711,
-        "aggregation_reduced_by": 562,
-        "candidate_lines": 2844,
+        "aggregated_entries": 717,
+        "aggregation_reduced_by": 563,
+        "candidate_lines": 2851,
         "duplicate_entries": 1571,
         "invalid_entries": 0,
-        "normalized_entries": 1273,
-        "total_lines": 11370,
-        "valid_entries": 1273
+        "normalized_entries": 1280,
+        "total_lines": 11398,
+        "valid_entries": 1280
       },
       "status": "success"
     },
@@ -33,22 +33,22 @@
         "spamhaus_drop/spamhaus_drop.txt"
       ],
       "feed_id": "spamhaus_drop",
-      "generated_at": "2026-12-02T08:42:36+00:00",
+      "generated_at": "2026-12-03T11:15:05+00:00",
       "metadata": {
         "parser": "spamhaus_drop"
       },
       "output_dir": "spamhaus_drop",
       "output_file": "spamhaus_drop.txt",
-      "record_count": 1623,
+      "record_count": 1625,
       "stats": {
-        "aggregated_entries": 1623,
+        "aggregated_entries": 1625,
         "aggregation_reduced_by": 132,
-        "candidate_lines": 1756,
+        "candidate_lines": 1758,
         "duplicate_entries": 1,
         "invalid_entries": 0,
-        "normalized_entries": 1755,
-        "total_lines": 1761,
-        "valid_entries": 1755
+        "normalized_entries": 1757,
+        "total_lines": 1763,
+        "valid_entries": 1757
       },
       "status": "success"
     },
@@ -56,7 +56,7 @@
       "chunk_count": 0,
       "chunk_files": [],
       "feed_id": "spamhaus_edrop",
-      "generated_at": "2026-12-02T08:42:36+00:00",
+      "generated_at": "2026-12-03T11:15:05+00:00",
       "metadata": {
         "parser": "spamhaus_drop"
       },
@@ -84,22 +84,22 @@
         "firehol_level1/firehol_level1.txt"
       ],
       "feed_id": "firehol_level1",
-      "generated_at": "2026-12-02T08:42:36+00:00",
+      "generated_at": "2026-12-03T11:15:05+00:00",
       "metadata": {
         "parser": "firehol_level1"
       },
       "output_dir": "firehol_level1",
       "output_file": "firehol_level1.txt",
-      "record_count": 4598,
+      "record_count": 4631,
       "stats": {
-        "aggregated_entries": 4598,
+        "aggregated_entries": 4631,
         "aggregation_reduced_by": 0,
-        "candidate_lines": 4598,
+        "candidate_lines": 4631,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 4598,
-        "total_lines": 4631,
-        "valid_entries": 4598
+        "normalized_entries": 4631,
+        "total_lines": 4664,
+        "valid_entries": 4631
       },
       "status": "success"
     },
@@ -110,22 +110,22 @@
         "emerging_compromised/emerging_compromised.txt"
       ],
       "feed_id": "emerging_compromised",
-      "generated_at": "2026-12-02T08:42:37+00:00",
+      "generated_at": "2026-12-03T11:15:05+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "emerging_compromised",
       "output_file": "emerging_compromised.txt",
-      "record_count": 572,
+      "record_count": 611,
       "stats": {
-        "aggregated_entries": 572,
-        "aggregation_reduced_by": 5,
-        "candidate_lines": 577,
+        "aggregated_entries": 611,
+        "aggregation_reduced_by": 7,
+        "candidate_lines": 618,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 577,
-        "total_lines": 577,
-        "valid_entries": 577
+        "normalized_entries": 618,
+        "total_lines": 618,
+        "valid_entries": 618
       },
       "status": "success"
     },
@@ -133,7 +133,7 @@
       "chunk_count": 0,
       "chunk_files": [],
       "feed_id": "abuse_sslbl",
-      "generated_at": "2026-12-02T08:42:37+00:00",
+      "generated_at": "2026-12-03T11:15:05+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -159,7 +159,7 @@
         "feodo_tracker/feodo_tracker.txt"
       ],
       "feed_id": "feodo_tracker",
-      "generated_at": "2026-12-02T08:42:37+00:00",
+      "generated_at": "2026-12-03T11:15:05+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -185,7 +185,7 @@
         "feodo_recommended/feodo_recommended.txt"
       ],
       "feed_id": "feodo_recommended",
-      "generated_at": "2026-12-02T08:42:37+00:00",
+      "generated_at": "2026-12-03T11:15:05+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -205,7 +205,7 @@
       "status": "success"
     },
     {
-      "chunk_count": 7,
+      "chunk_count": 8,
       "chunk_files": [
         "cins_army/feed_01.txt",
         "cins_army/feed_02.txt",
@@ -214,19 +214,20 @@
         "cins_army/feed_05.txt",
         "cins_army/feed_06.txt",
         "cins_army/feed_07.txt",
+        "cins_army/feed_08.txt",
         "cins_army/cins_army.txt"
       ],
       "feed_id": "cins_army",
-      "generated_at": "2026-12-02T08:42:38+00:00",
+      "generated_at": "2026-12-03T11:15:06+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "cins_army",
       "output_file": "cins_army.txt",
-      "record_count": 13243,
+      "record_count": 13402,
       "stats": {
-        "aggregated_entries": 13243,
-        "aggregation_reduced_by": 1757,
+        "aggregated_entries": 13402,
+        "aggregation_reduced_by": 1598,
         "candidate_lines": 15000,
         "duplicate_entries": 0,
         "invalid_entries": 0,
@@ -243,7 +244,7 @@
         "dshield_top20/dshield_top20.txt"
       ],
       "feed_id": "dshield_top20",
-      "generated_at": "2026-12-02T08:42:38+00:00",
+      "generated_at": "2026-12-03T11:15:06+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -269,7 +270,7 @@
         "dshield_top10/dshield_top10.txt"
       ],
       "feed_id": "dshield_top10",
-      "generated_at": "2026-12-02T08:42:38+00:00",
+      "generated_at": "2026-12-03T11:15:07+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -295,7 +296,7 @@
         "dshield_block/dshield_block.txt"
       ],
       "feed_id": "dshield_block",
-      "generated_at": "2026-12-02T08:42:38+00:00",
+      "generated_at": "2026-12-03T11:15:07+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -321,7 +322,7 @@
         "dshield_topips/dshield_topips.txt"
       ],
       "feed_id": "dshield_topips",
-      "generated_at": "2026-12-02T08:42:38+00:00",
+      "generated_at": "2026-12-03T11:15:07+00:00",
       "metadata": {
         "parser": "plain_text"
       },
@@ -345,7 +346,7 @@
       "chunk_files": [],
       "error": "fetch failed: 410 Client Error: Gone for url: https://urlhaus.abuse.ch/downloads/hostfile/",
       "feed_id": "urlhaus",
-      "generated_at": "2026-12-02T08:42:38+00:00",
+      "generated_at": "2026-12-03T11:15:07+00:00",
       "metadata": {},
       "output_dir": "urlhaus",
       "output_file": "urlhaus.txt",
@@ -369,22 +370,22 @@
         "blocklist_de/blocklist_de.txt"
       ],
       "feed_id": "blocklist_de",
-      "generated_at": "2026-12-02T08:42:39+00:00",
+      "generated_at": "2026-12-03T11:15:08+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "blocklist_de",
       "output_file": "blocklist_de.txt",
-      "record_count": 17923,
+      "record_count": 16714,
       "stats": {
-        "aggregated_entries": 17923,
-        "aggregation_reduced_by": 8941,
-        "candidate_lines": 26864,
+        "aggregated_entries": 16714,
+        "aggregation_reduced_by": 8738,
+        "candidate_lines": 25452,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 26864,
-        "total_lines": 26864,
-        "valid_entries": 26864
+        "normalized_entries": 25452,
+        "total_lines": 25452,
+        "valid_entries": 25452
       },
       "status": "success"
     },
@@ -395,49 +396,48 @@
         "binarydefense/binarydefense.txt"
       ],
       "feed_id": "binarydefense",
-      "generated_at": "2026-12-02T08:42:40+00:00",
+      "generated_at": "2026-12-03T11:15:08+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "binarydefense",
       "output_file": "binarydefense.txt",
-      "record_count": 809,
+      "record_count": 1183,
       "stats": {
-        "aggregated_entries": 809,
-        "aggregation_reduced_by": 19,
-        "candidate_lines": 829,
+        "aggregated_entries": 1183,
+        "aggregation_reduced_by": 37,
+        "candidate_lines": 1221,
         "duplicate_entries": 1,
         "invalid_entries": 0,
-        "normalized_entries": 828,
-        "total_lines": 842,
-        "valid_entries": 828
+        "normalized_entries": 1220,
+        "total_lines": 1234,
+        "valid_entries": 1220
       },
       "status": "success"
     },
     {
-      "chunk_count": 2,
+      "chunk_count": 1,
       "chunk_files": [
         "greensnow/feed_01.txt",
-        "greensnow/feed_02.txt",
         "greensnow/greensnow.txt"
       ],
       "feed_id": "greensnow",
-      "generated_at": "2026-12-02T08:42:41+00:00",
+      "generated_at": "2026-12-03T11:15:08+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "greensnow",
       "output_file": "greensnow.txt",
-      "record_count": 2670,
+      "record_count": 1503,
       "stats": {
-        "aggregated_entries": 2670,
-        "aggregation_reduced_by": 165,
-        "candidate_lines": 2835,
+        "aggregated_entries": 1503,
+        "aggregation_reduced_by": 43,
+        "candidate_lines": 1546,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 2835,
-        "total_lines": 2835,
-        "valid_entries": 2835
+        "normalized_entries": 1546,
+        "total_lines": 1546,
+        "valid_entries": 1546
       },
       "status": "success"
     },
@@ -448,22 +448,22 @@
         "public_doh_ipv4/public_doh_ipv4.txt"
       ],
       "feed_id": "public_doh_ipv4",
-      "generated_at": "2026-12-02T08:42:41+00:00",
+      "generated_at": "2026-12-03T11:15:09+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "public_doh_ipv4",
       "output_file": "public_doh_ipv4.txt",
-      "record_count": 1638,
+      "record_count": 1643,
       "stats": {
-        "aggregated_entries": 1638,
+        "aggregated_entries": 1643,
         "aggregation_reduced_by": 72,
-        "candidate_lines": 1710,
+        "candidate_lines": 1715,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 1710,
-        "total_lines": 1710,
-        "valid_entries": 1710
+        "normalized_entries": 1715,
+        "total_lines": 1715,
+        "valid_entries": 1715
       },
       "status": "success"
     },
@@ -474,25 +474,25 @@
         "public_doh_ipv6/public_doh_ipv6.txt"
       ],
       "feed_id": "public_doh_ipv6",
-      "generated_at": "2026-12-02T08:42:41+00:00",
+      "generated_at": "2026-12-03T11:15:09+00:00",
       "metadata": {
         "parser": "plain_text"
       },
       "output_dir": "public_doh_ipv6",
       "output_file": "public_doh_ipv6.txt",
-      "record_count": 1055,
+      "record_count": 1053,
       "stats": {
-        "aggregated_entries": 1055,
-        "aggregation_reduced_by": 60,
-        "candidate_lines": 1115,
+        "aggregated_entries": 1053,
+        "aggregation_reduced_by": 59,
+        "candidate_lines": 1112,
         "duplicate_entries": 0,
         "invalid_entries": 0,
-        "normalized_entries": 1115,
-        "total_lines": 1115,
-        "valid_entries": 1115
+        "normalized_entries": 1112,
+        "total_lines": 1112,
+        "valid_entries": 1112
       },
       "status": "success"
     }
   ],
-  "generated_at": "2026-12-02T08:42:41+00:00"
+  "generated_at": "2026-12-03T11:15:09+00:00"
 }
